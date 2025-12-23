@@ -1,0 +1,158 @@
+*{
+    margin:0; padding:0; box-sizing:border-box;
+    font-family:"Tajawal",sans-serif;
+}
+body{
+    background:#E7D8D5;
+    color:#333;
+    overflow-x:hidden;
+        padding-top: 67px; /* تعويض الهيدر */
+
+}
+
+/* ================== HEADER ================== */
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;       /* مسافة بين الصورة والنص */
+    font-size:22px;
+    font-weight:bold;
+    color:white;     /* غيّر اللون حسب هيدر موقعك */
+   
+}
+
+.logo-img{
+    width:40px;       /* حجم اللوجو */
+    height:40px;
+    object-fit:contain;
+     border:2px red  solid;
+    border-radius: 50%;
+}
+
+
+
+header{
+    width:100%;
+    background:#C66161;
+    color:white;
+    height:60px;
+    padding:0 40px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    position:fixed;
+    top:0;
+    z-index:2000;
+}
+nav{
+    display:flex; gap:20px;
+}
+
+nav a{
+    color:white; text-decoration:none; transition:.3s;
+}
+nav a:hover{ opacity:.7; }
+
+.menu-btn{
+    display:none; font-size:28px; cursor:pointer;
+}
+
+@media(max-width:768px){
+    nav{
+        flex-direction:column;
+        position:fixed;
+        top:90px; right:-100%;
+        height:100vh; width:30%;
+        background:#C66161;
+        padding:30px;
+        transition:.4s;
+    }
+    nav.active{ right:0; }
+    .menu-btn{ display:block; }
+}
+
+
+/* ================== FOOTER ================== */
+footer{
+    background:#C66161;
+    color:white;
+    text-align:center;
+    padding:10px 0; /* ارتفاع صغير وأنيق */
+
+}
+/* .en{
+    height: 5px;
+    background-color: #ff6600;
+} */
+
+.social-icons a {
+    color: white;
+    font-size: 22px;
+    margin-left: 15px;
+}
+
+.social-icons{
+    background-color: #8B3A3A;
+    text-align: center;
+}
+.footer-bottom{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    text-align: center;
+}
+.footer-col h3{
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #8B3A3A;
+}
+
+.footer-col h4{
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #8B3A3A;
+}
+
+.footer-col a{
+    display: block;
+    margin: 7px 0;
+    text-decoration: none;
+    color: #8B3A3A;
+    transition: .3s;
+    font-size: 15px;
+}
+.footer-col a:hover{
+    color: #8B3A3A;
+    transform: translateX(-5px);
+}
+
+/* ====== معلومات الصيدلية (أسفل الصفحة) ====== */
+.pharmacy-info{
+    width:100%;
+    background:#D8A39D; 
+    padding:10px 0;
+    overflow:hidden;
+    /* border-top:2px solid #a00000;
+    border-bottom:2px solid #a00000; */
+    margin-top:20px;
+}
+
+.pharmacy-scroll{
+    white-space:nowrap;
+    display:inline-block;
+    padding-left:100%;
+    color:white;
+    font-size:14px;
+    font-weight:bold;
+    animation: pharmacyMove 18s linear infinite;
+}
+
+/* حركة النص */
+@keyframes pharmacyMove{
+    0%{ transform:translateX(0); }
+    100%{ transform:translateX(-100%); }
+}
+
+
+
+

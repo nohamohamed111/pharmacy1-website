@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title> الرئيسية</title>
+<link rel="stylesheet"  href="index.css">
+<link rel="icon"  href="alogophi.ico">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<!-- ================= HEADER ================= -->
+<header>
+   <div class="logo">
+        <img src="alogoph.jpg" alt="صيدلية الرحمة" class="logo-img">
+        <span>صيدلية الرحمة</span>
+   </div>
+
+    <nav id="nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="meddicine.html">الأدوية</a>
+        <a href="#">العروض</a>
+        <a href="ourservice.html">خدماتنا</a>
+        <a href="connectwithus.html">تواصل معنا</a>
+    </nav>
+
+    
+    <div class="menu-btn" onclick="toggleMenu()">☰</div>
+</header>
+
+<!-- log -->
+ <!-- أزرار تسجيل الدخول + السلة -->
+   <div class="auth-cart-box">
+
+    <a href="login.html" class="auth-btn">
+        <i class="fas fa-user"></i>
+        تسجيل الدخول / إنشاء حساب
+    </a>
+
+    <!-- <a href="shopnow.html" class="cart-circle">
+        <i class="fas fa-shopping-cart"></i>
+    </a> -->
+    <a href="shopnow.html" class="cart-circle" onclick="return needLogin()">
+    <i class="fas fa-shopping-cart"></i>
+</a>
+
+<script>
+    function needLogin() {
+        alert("يجب تسجيل الدخول أولاً!");
+        return false; // يمنع الانتقال للصفحة
+    }
+</script>
+
+
+</div>
+
+
+<!-- ================= VIDEO HERO ================= -->
+
+
+    <div class="hero-video">
+
+    <video id="parallaxVideo" autoplay  muted playsinline></video>
+
+    <!-- السهم اليسار -->
+    <button class="video-btn left-btn" onclick="prevVideo()">
+        &#10094;
+    </button>
+
+    <!-- السهم اليمين -->
+    <button class="video-btn right-btn" onclick="nextVideo()">
+        &#10095;
+    </button>
+
+</div>
+
+
+    <div class="hero-overlay fade-up">
+        <h1>أهلاً بك في صيدلية الرحمة</h1>
+        <p>أفضل أسعار – أسرع توصيل – خدمة 24 ساعة</p><br>
+      <button class="btn" onclick="return needLogin()">ابدأ التسوق الآن</button>
+
+<script>
+    function needLogin() {
+        alert("يجب تسجيل الدخول أولاً!");
+        return false; // يمنع أي انتقال أو حدث
+    }
+</script>
+
+</div>
+
+<!-- ================= GALLERY ================= -->
+<h2 class="section-title fade-up">صور من منتجاتنا</h2>
+<div class="gallery">
+    <img class="zoom-in" src="aimg1.jpeg">
+    <img class="zoom-in" src="aimg2.jpeg">
+    <img class="zoom-in" src="aimg3.jpeg">
+    <img class="zoom-in" src="aimg4.jpeg">
+</div><br><br>
+
+
+<!-- ================= DISCOUNT BAR ================= -->
+<div class="discount-bar">
+    <div class="scroll-text">
+        🎉 خصم 30% على جميع الفيتامينات! ✨ توصيل مجاني للطلبات فوق 30  LYD💊 عروض حصرية لليوم فقط! 🚀
+    </div>
+</div><br>
+<!-- ================= ADS ================= -->
+<h2 class="section-title fade-up">دعايات وعروض</h2>
+<div class="ads">
+    <div class="ad fade-up">
+        <img src="avitamin.jpeg">
+        <h3>خصم 30% على الفيتامينات</h3>
+    </div>
+
+    <div class="ad fade-up">
+        <img src="askin.jpeg">
+        <h3>عروض البشرة</h3>
+    </div>
+
+    <div class="ad fade-up">
+        <img src="aichild.jpeg">
+        <h3>منتجات الأطفال</h3>
+    </div>
+</div>
+
+<!-- ================= FOOTER ================= -->
+<div class="pharmacy-info">
+    <div class="pharmacy-scroll">
+        🌿 صيدلية الرحمة توفر أفضل الأدوية الأصلية — 💊 خدمة توصيل سريعة — 🩺 استشارات مجانية — 🌟 منتجات عناية بالبشرة والشعر — 👶 رعاية خاصة للأطفال — 🏥 على مدار 24 ساعة — 💯 عروض وتخفيضات يومية!
+    </div>
+</div>
+
+<br><br>
+ <!-- أسفل الفوتر -->
+    <div class="footer-bottom">
+        <div class="footer-col">
+            <h4>الإدارة الرئيسية</h4>
+            <p>+218928164726</p>
+            <p>+218910351822</p>
+            <p>info@almhema.ly</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>التسويق</h4>
+            <p>+218930424310</p>
+            <p>+218910320767</p>
+            <p>marketing@almhema.ly</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>التوظيف</h4>
+            <p>+218919079819</p>
+            <p>+218944702614</p>
+            <p>hr@almhema.ly</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>إدارة الصيدليات</h4>
+            <p>+218915334653</p>
+            <p>+218913109132</p>
+            <p>pharmacy@almhema.ly</p>
+        </div>
+    </div>
+<br><br>
+  <!-- أيقونات التواصل الأصلية -->
+        <div class="social-icons">
+            <a href="https://www.facebook.com/ "       target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/  " target="_blank"><i class="fab fa-whatsapp"></i></a>
+        </div>
+
+
+<footer>
+   <!-- <div class="social-icons"> -->  
+    <!-- <div class="en"> -->
+        <h6> جميع الحقوق محفوظة 2025 &copy;   </h6>
+    <!-- </div> -->
+ </footer>
+
+<!-- ================= JS ================= -->
+<script>
+/* Mobile menu */
+function toggleMenu(){
+    document.getElementById("nav").classList.toggle("active");
+}
+
+/* Scroll animations */
+function revealOnScroll(){
+    document.querySelectorAll('.fade-up, .zoom-in').forEach(el=>{
+        let top = el.getBoundingClientRect().top;
+        if(top < window.innerHeight - 70){
+            el.classList.add('show');
+        }
+    });
+}
+window.addEventListener("scroll", revealOnScroll);
+revealOnScroll();
+
+/* Parallax video */
+window.addEventListener("scroll",()=>{
+    let y = window.scrollY;
+    document.getElementById("parallaxVideo").style.transform =
+        `translate(-50%, calc(-50% + ${y * 0.25}px))`;
+});
+</script>
+<script>
+// قائمة الفيديوهات
+const videos = [
+    "1104008_1080p_Disease_3840x2160.mp4",
+    "4935735_People_Person_3840x2160.mp4",
+     "4935742_People_Person_3840x2160.mp4",
+     
+];
+
+let index = 0;
+let videoElement = document.getElementById("parallaxVideo");
+
+// تشغيل الفيديو
+function playVideo(i){
+    index = i;
+    if(index < 0) index = videos.length - 1;
+    if(index >= videos.length) index = 0;
+
+    videoElement.src = videos[index];
+    videoElement.play();
+}
+
+// أول فيديو
+playVideo(0);
+
+// عند انتهاء الفيديو – شغّل اللي بعده
+videoElement.addEventListener("ended", () => {
+    playVideo(index + 1);
+});
+
+// زر التالي
+function nextVideo(){
+    playVideo(index + 1);
+}
+
+// زر السابق
+function prevVideo(){
+    playVideo(index - 1);
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,398 @@
+*{
+    margin:0; padding:0; box-sizing:border-box;
+    font-family:"Tajawal",sans-serif;
+}
+body{
+    background:#E7D8D5;
+    color:#333;
+    overflow-x:hidden;
+        padding-top: 67px; /* تعويض الهيدر */
+
+}
+
+
+
+/* ================== DISCOUNT BAR (GRADIENT + GLOW) ================== */
+.discount-bar{
+    width:100%;
+    padding:8px 0;
+    /* position:fixed;
+    top:0;
+    left:0; */
+    z-index:3000;
+    overflow:hidden;
+    background: linear-gradient(90deg, #B75E4E, #B86963, #8B3A3A);
+    background-size: 300% 300%;
+    animation: gradientMove 6s infinite linear;
+    box-shadow:0 0 20px rgba(255,0,0,0.7);
+}
+
+@keyframes gradientMove{
+    0%{ background-position:0% 50%; }
+    100%{ background-position:100% 50%; }
+}
+
+.scroll-text{
+    white-space:nowrap;
+    display:inline-block;
+    padding-left:100%;
+    animation:scroll-left 12s linear infinite;
+    font-size:17px;
+    color:white;
+    font-weight:bold;
+}
+
+@keyframes scroll-left{
+    0%{ transform:translateX(0); }
+    100%{ transform:translateX(-100%); }
+}
+
+/* ================== HEADER ================== */
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;       /* مسافة بين الصورة والنص */
+    font-size:22px;
+    font-weight:bold;
+    color:white;     /* غيّر اللون حسب هيدر موقعك */
+   
+}
+
+.logo-img{
+    width:40px;       /* حجم اللوجو */
+    height:40px;
+    object-fit:contain;
+     border:2px red  solid;
+    border-radius: 50%;
+}
+
+
+
+header{
+    width:100%;
+    background:#C66161;
+    color:white;
+    height:60px;
+    padding:0 40px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    position:fixed;
+    top:0;
+    z-index:2000;
+}
+nav{
+    display:flex; gap:20px;
+}
+
+nav a{
+    color:white; text-decoration:none; transition:.3s;
+}
+nav a:hover{ opacity:.7; }
+
+.menu-btn{
+    display:none; font-size:28px; cursor:pointer;
+}
+
+@media(max-width:768px){
+    nav{
+        flex-direction:column;
+        position:fixed;
+        top:90px; right:-100%;
+        height:100vh; width:30%;
+        background:#C66161;
+        padding:30px;
+        transition:.4s;
+    }
+    nav.active{ right:0; }
+    .menu-btn{ display:block; }
+}
+/*++++++++++++++++++++++++++*/
+/* ====== صندوق التسجيل + السلة ====== */
+.auth-cart-box{
+    background:white;
+    padding:15px 22px;
+    border-radius:16px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.12);
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:15px;
+    width: fit-content;
+    margin:20px auto;       /* ليتوسّط في الصفحة */
+    border:2px solid #ffcccc;
+}
+
+/* زر تسجيل الدخول */
+.auth-btn{
+    background:#C66161;
+    color:white;
+    padding:10px 20px;
+    border-radius:25px;
+    text-decoration:none;
+    font-size:15px;
+    display:flex;
+    align-items:center;
+    gap:8px;
+    transition:.3s;
+}
+.auth-btn:hover{
+    background:#a00000;
+    transform:scale(1.05);
+}
+
+/* دائرة أيقونة السلة */
+.cart-circle{
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    background:#ffcccc;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:20px;
+    text-decoration:none;
+    color:#cc0000;
+    border:2px solid #cc0000;
+    transition:0.3s;
+}
+.cart-circle:hover{
+    background:#cc0000;
+    color:white;
+    transform:scale(1.12);
+}
+
+/* ================== VIDEO HERO (PARALLAX FIXED) ================== */
+/* أزرار الفيديو */
+.video-btn{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    background:rgba(0,0,0,0.4);
+    color:white;
+    border:none;
+    padding:12px 18px;
+    font-size:32px;
+    cursor:pointer;
+    border-radius:8px;
+    transition:0.3s;
+    z-index:5;
+}
+
+.video-btn:hover{
+    background:rgba(0,0,0,0.7);
+}
+
+/* زر اليسار */
+.left-btn{
+    left:15px;
+}
+
+/* زر اليمين */
+.right-btn{
+    right:15px;
+}
+
+
+.hero-video{
+    margin-top:30px;
+    height:380px;
+    position:relative;
+    overflow:hidden;
+}
+
+.hero-video video{
+    width:100%;
+    position:absolute;
+    top:50%; left:50%;
+    transform:translate(-50%,-50%);
+    min-width:100%; 
+    min-height:100%;
+    object-fit:cover;
+    filter:brightness(60%);
+    will-change:transform;
+    z-index:1;
+}
+
+ .hero-overlay{
+    position:absolute;
+    top:50%; right:30%;
+    transform:translate(50%,-50%);
+    text-align:center;
+    color:white;
+    z-index:2;
+}  
+.btn{
+    padding:12px 20px;
+    background:#C66161;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+.btn:hover{ background:#9a0000; }
+
+/* ================== TITLES ================== */
+.section-title{
+    text-align:center;
+    font-size:28px;
+    margin-top:40px;
+    margin-bottom:20px;
+    color:#8B3A3A;
+}
+
+/* ================== GALLERY ================== */
+.gallery{
+    padding:40px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:20px;
+}
+.gallery img{
+    width:100%; height:180px;
+    object-fit:cover;
+    border-radius:12px;
+    opacity:0;
+    transform:scale(.9);
+    transition:1s;
+}
+
+
+
+
+
+
+
+/* ================== ADS ================== */
+.ads{
+    padding:40px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+.ad{
+    background:white;
+    border-radius:14px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 2px 10px #0003;
+    opacity:0;
+    transform:translateY(20px);
+    transition:1s;
+}
+.ad img{
+    width:100%; height:160px;
+    object-fit:fill;
+    border-radius:12px; margin-bottom:10px;
+}
+.ad:hover{ transform:translateY(-5px) scale(1.03); }
+
+.ad h3{
+    color: #8B3A3A;
+}
+
+/* ================== ANIMATIONS ================== */
+.fade-up{
+    opacity:0;
+    transform:translateY(30px);
+    transition:1s;
+}
+.fade-up.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.zoom-in{
+    opacity:0;
+    transform:scale(.7);
+    transition:1s;
+}
+.zoom-in.show{
+    opacity:1;
+    transform:scale(1);
+}
+
+/* ================== FOOTER ================== */
+footer{
+    background:#C66161;
+    color:white;
+    text-align:center;
+    padding:10px 0; /* ارتفاع صغير وأنيق */
+
+}
+/* .en{
+    height: 5px;
+    background-color: #ff6600;
+} */
+
+.social-icons a {
+    color: white;
+    font-size: 22px;
+    margin-left: 15px;
+}
+
+.social-icons{
+    background-color: #8B3A3A;
+    text-align: center;
+}
+.footer-bottom{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    text-align: center;
+}
+.footer-col h3{
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #8B3A3A;
+}
+
+.footer-col h4{
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #8B3A3A;
+}
+
+.footer-col a{
+    display: block;
+    margin: 7px 0;
+    text-decoration: none;
+    color: #8B3A3A;
+    transition: .3s;
+    font-size: 15px;
+}
+.footer-col a:hover{
+    color: #8B3A3A;
+    transform: translateX(-5px);
+}
+
+/* ====== معلومات الصيدلية (أسفل الصفحة) ====== */
+.pharmacy-info{
+    width:100%;
+    background:#D8A39D; 
+    padding:10px 0;
+    overflow:hidden;
+    /* border-top:2px solid #a00000;
+    border-bottom:2px solid #a00000; */
+    margin-top:20px;
+}
+
+.pharmacy-scroll{
+    white-space:nowrap;
+    display:inline-block;
+    padding-left:100%;
+    color:white;
+    font-size:14px;
+    font-weight:bold;
+    animation: pharmacyMove 18s linear infinite;
+}
+
+/* حركة النص */
+@keyframes pharmacyMove{
+    0%{ transform:translateX(0); }
+    100%{ transform:translateX(-100%); }
+}
+
+
+
+

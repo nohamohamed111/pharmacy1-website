@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title> تواصل معنا</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="stylesheet"  href="connectwithus.css">
+<link rel="icon"  href="alogophi.ico">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+
+<body>
+
+
+
+<!-- ================= HEADER ================= -->
+<header>
+   <div class="logo">
+        <img src="alogoph.jpg" alt="صيدلية الرحمة" class="logo-img">
+        <span>صيدلية الرحمة</span>
+   </div>
+
+    <nav id="nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="meddicine.html">الأدوية</a>
+        <a href="#">العروض</a>
+        <a href="ourservice.html">خدماتنا</a>
+        <a href="connectwithus.html">تواصل معنا</a>
+    </nav>
+
+    
+    <div class="menu-btn" onclick="toggleMenu()">☰</div>
+</header>
+
+<!-- log -->
+ <!-- أزرار تسجيل الدخول + السلة -->
+   <div class="auth-cart-box">
+
+    <a href="login.html" class="auth-btn">
+        <i class="fas fa-user"></i>
+        تسجيل الدخول / إنشاء حساب
+    </a>
+
+   
+
+      <a href="shopnow.html" class="cart-circle" onclick="return needLogin()">
+    <i class="fas fa-shopping-cart"></i>
+</a>
+<script>
+    function needLogin() {
+        alert("يجب تسجيل الدخول أولاً!");
+        return false; // يمنع الانتقال للصفحة
+    }
+</script>
+</div><br><br>
+<!-- end  -->
+
+<!-- ================= DISCOUNT BAR ================= -->
+<div class="discount-bar">
+    <div class="scroll-text">
+        🎉 خصم 50% على جميع الفيتامينات! ✨ توصيل مجاني للطلبات فوق 30$ 💊 عروض حصرية لليوم فقط! 🚀
+    </div>
+</div><br>
+<!-- eeee -->
+ <section class="contact-section">
+
+    <h2 class="contact-title">تواصل معنا</h2>
+    <p class="contact-subtitle">يسعدنا تواصلك معنا لأي استفسار أو اقتراح.</p>
+<br>
+    <div class="contact-grid">
+
+        <!-- نموذج التواصل -->
+        <div class="contact-form-box">
+            <h3>نموذج التواصل</h3>
+
+            <form class="contact-form">
+                <label>الاسم</label>
+                <input type="text" placeholder="اكتب اسمك هنا" required>
+
+                <label>البريد الإلكتروني</label>
+                <input type="email" placeholder="example@mail.com" required>
+
+                <label>رقم الجوال</label>
+                <input type="text" placeholder="09XXXXXXXX" required>
+
+                <label>الرسالة</label>
+                <textarea rows="4" placeholder="اكتب رسالتك هنا" required></textarea>
+
+                <button type="submit" class="contact-btn">إرسال الرسالة</button>
+            </form>
+        </div>
+
+        <!-- معلومات التواصل + الخريطة -->
+        <div class="contact-info-box">
+            <h3>معلومات التواصل</h3>
+
+            <p><i class="fas fa-phone"></i> الهاتف: +218 91 000 0000</p>
+            <p><i class="fab fa-whatsapp"></i> واتساب: +218 92 000 0000</p>
+            <p><i class="fas fa-location-dot"></i> العنوان: طرابلس – شارع مثال – ليبيا</p>
+
+            <h4 class="map-title">موقعنا على الخريطة</h4>
+
+            <div class="map-box">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3121.909!2d13.191!3d32.887!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0:0x0!2zMzLCsDUzJzEyIjEgMTPCsDExJzI4IkU!5e0!3m2!1sar!2s!4v0000000000000" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+<!-- ================= FOOTER ================= -->
+<div class="pharmacy-info">
+    <div class="pharmacy-scroll">
+        🌿 صيدلية الرحمة توفر أفضل الأدوية الأصلية — 💊 خدمة توصيل سريعة — 🩺 استشارات مجانية — 🌟 منتجات عناية بالبشرة والشعر — 👶 رعاية خاصة للأطفال — 🏥 على مدار 24 ساعة — 💯 عروض وتخفيضات يومية!
+    </div>
+</div>
+
+<br><br>
+ <!-- أسفل الفوتر -->
+    <div class="footer-bottom">
+        <div class="footer-col">
+            <h4>الإدارة الرئيسية</h4>
+            <p>+218928164726</p>
+            <p>+218910351822</p>
+            <p>info@almhema.ly</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>التسويق</h4>
+            <p>+218930424310</p>
+            <p>+218910320767</p>
+            <p>marketing@almhema.ly</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>التوظيف</h4>
+            <p>+218919079819</p>
+            <p>+218944702614</p>
+            <p>hr@almhema.ly</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>إدارة الصيدليات</h4>
+            <p>+218915334653</p>
+            <p>+218913109132</p>
+            <p>pharmacy@almhema.ly</p>
+        </div>
+    </div>
+<br><br>
+
+
+  <!-- أيقونات التواصل الأصلية -->
+        <div class="social-icons">
+            <a href="https://www.facebook.com/ "       target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/  " target="_blank"><i class="fab fa-whatsapp"></i></a>
+        </div>
+
+
+<footer>
+  
+        <h6> جميع الحقوق محفوظة 2025 &copy;   </h6>
+  
+ </footer>
+
+<!-- ================= JS ================= -->
+<script>
+/* Mobile menu */
+function toggleMenu(){
+    document.getElementById("nav").classList.toggle("active");
+}
+
+/* Scroll animations */
+function revealOnScroll(){
+    document.querySelectorAll('.fade-up, .zoom-in').forEach(el=>{
+        let top = el.getBoundingClientRect().top;
+        if(top < window.innerHeight - 70){
+            el.classList.add('show');
+        }
+    });
+}
+window.addEventListener("scroll", revealOnScroll);
+revealOnScroll();
+
+
+</script>
+
+</body>
+</html>

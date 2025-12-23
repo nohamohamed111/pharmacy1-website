@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حساب المستخدم </title>
+<link rel="stylesheet"  href="useraccount.css">
+<link rel="icon"  href="alogophi.ico">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+
+<body>
+
+
+
+<!-- ================= HEADER ================= -->
+<header>
+   <div class="logo">
+        <img src="alogoph.jpg" alt="صيدلية الرحمة" class="logo-img">
+        <span>صيدلية الرحمة</span>
+   </div>
+
+    <nav id="nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="meddicine.html">الأدوية</a>
+        <a href="#">العروض</a>
+        <a href="ourservice.html">خدماتنا</a>
+        <a href="connectwithus.html">تواصل معنا</a>
+    </nav>
+
+    
+    <div class="menu-btn" onclick="toggleMenu()">☰</div>
+</header>
+
+<!-- log -->
+ <!-- أزرار تسجيل الدخول + السلة -->
+   <div class="auth-cart-box">
+
+    <a href="#" class="auth-btn">
+        <i class="fas fa-user"></i>
+        تسجيل الدخول / إنشاء حساب
+    </a>
+
+    <a href="#" class="cart-circle">
+        <i class="fas fa-shopping-cart"></i>
+    </a>
+
+</div>
+<!-- end  -->
+ <section class="account-page">
+
+    <h2 class="acc-title">حسابي</h2>
+
+    <div class="account-grid">
+
+        <!-- القائمة الجانبية -->
+        <aside class="account-menu">
+            <a class="active" onclick="showTab('orders')">الطلبات السابقة</a>
+            <a onclick="showTab('addresses')">العناوين</a>
+            <a onclick="showTab('payment')">بيانات الدفع</a>
+        </aside>
+
+        <!-- محتوى الصفحة -->
+        <div class="account-content">
+
+            <!--  الطلبات السابقة -->
+            <div id="orders" class="acc-tab">
+                <h3>الطلبات السابقة</h3>
+
+                <div class="order-card">
+                    <p><strong>طلب رقم:</strong> #1024</p>
+                    <p><strong>التاريخ:</strong> 2025-01-10</p>
+                    <p><strong>المجموع:</strong> 45 د.ل</p>
+                    <span class="status delivered">تم التوصيل</span>
+                </div>
+
+                <div class="order-card">
+                    <p><strong>طلب رقم:</strong> #1023</p>
+                    <p><strong>التاريخ:</strong> 2024-12-12</p>
+                    <p><strong>المجموع:</strong> 36 د.ل</p>
+                    <span class="status pending">قيد التجهيز</span>
+                </div>
+            </div>
+
+            <!-- العناوين -->
+            <div id="addresses" class="acc-tab" style="display:none;">
+                <h3>العناوين المحفوظة</h3>
+
+                <div class="address-card">
+                    <p><strong>العنوان:</strong> طرابلس – شارع النور</p>
+                    <p><strong>هاتف:</strong> 0912345678</p>
+                </div>
+
+                <button class="add-btn">إضافة عنوان جديد</button>
+            </div>
+
+            <!-- بيانات الدفع -->
+            <div id="payment" class="acc-tab" style="display:none;">
+                <h3>بيانات الدفع</h3>
+
+                <p>لا توجد طرق دفع محفوظة.</p>
+                <button class="add-btn">إضافة بطاقة</button>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+<!-- ================= FOOTER ================= -->
+<div class="pharmacy-info">
+    <div class="pharmacy-scroll">
+        🌿 صيدلية الرحمة توفر أفضل الأدوية الأصلية — 💊 خدمة توصيل سريعة — 🩺 استشارات مجانية — 🌟 منتجات عناية بالبشرة والشعر — 👶 رعاية خاصة للأطفال — 🏥 على مدار 24 ساعة — 💯 عروض وتخفيضات يومية!
+    </div>
+</div>
+
+<br><br>
+ <!-- أسفل الفوتر -->
+    <div class="footer-bottom">
+        <div class="footer-col">
+            <h4>الإدارة الرئيسية</h4>
+            <p>+218928164726</p>
+            <p>+218910351822</p>
+            <p>info@almhema.ly</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>التسويق</h4>
+            <p>+218930424310</p>
+            <p>+218910320767</p>
+            <p>marketing@almhema.ly</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>التوظيف</h4>
+            <p>+218919079819</p>
+            <p>+218944702614</p>
+            <p>hr@almhema.ly</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>إدارة الصيدليات</h4>
+            <p>+218915334653</p>
+            <p>+218913109132</p>
+            <p>pharmacy@almhema.ly</p>
+        </div>
+    </div>
+<br><br>
+  <!-- أيقونات التواصل الأصلية -->
+        <div class="social-icons">
+            <a href="https://www.facebook.com/ "       target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/  " target="_blank"><i class="fab fa-whatsapp"></i></a>
+        </div>
+<br><br>
+<!-- ================= DISCOUNT BAR ================= -->
+<div class="discount-bar">
+    <div class="scroll-text">
+        🎉 خصم 50% على جميع الفيتامينات! ✨ توصيل مجاني للطلبات فوق 30$ 💊 عروض حصرية لليوم فقط! 🚀
+    </div>
+</div>
+<footer>
+   <!-- <div class="social-icons"> -->  
+    <!-- <div class="en"> -->
+        <h6> جميع الحقوق محفوظة 2025 &copy;   </h6>
+    <!-- </div> -->
+ </footer>
+
+<!-- ================= JS ================= -->
+<script>
+/* Mobile menu */
+function toggleMenu(){
+    document.getElementById("nav").classList.toggle("active");
+}
+
+/* Scroll animations */
+function revealOnScroll(){
+    document.querySelectorAll('.fade-up, .zoom-in').forEach(el=>{
+        let top = el.getBoundingClientRect().top;
+        if(top < window.innerHeight - 70){
+            el.classList.add('show');
+        }
+    });
+}
+window.addEventListener("scroll", revealOnScroll);
+revealOnScroll();
+
+
+</script>
+<script>
+function showTab(tab){
+    document.querySelectorAll(".acc-tab").forEach(el=> el.style.display="none");
+    document.getElementById(tab).style.display="block";
+
+    document.querySelectorAll(".account-menu a").forEach(el=> el.classList.remove("active"));
+    event.target.classList.add("active");
+}
+</script>
+
+</body>
+</html>

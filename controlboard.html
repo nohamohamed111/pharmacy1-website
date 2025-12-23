@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title> لوحة التحكم</title>
+<link rel="stylesheet"  href="controlboard.css">
+<link rel="icon"  href="alogophi.ico">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<!-- ================= HEADER ================= -->
+<header>
+   <div class="logo">
+        <img src="alogoph.jpg" alt="صيدلية الرحمة" class="logo-img">
+        <span>صيدلية الرحمة</span>
+   </div>
+
+    <nav id="nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="meddicine.html">الأدوية</a>
+        <a href="#">العروض</a>
+        <a href="ourservice.html">خدماتنا</a>
+        <a href="connectwithus.html">تواصل معنا</a>
+    </nav>
+
+    
+    <div class="menu-btn" onclick="toggleMenu()">☰</div>
+</header>
+
+
+<!-- ================= ADMIN DASHBOARD ================= -->
+<section class="admin-dashboard">
+
+    <!-- القائمة الجانبية -->
+    <aside class="admin-sidebar">
+        <h3>لوحة التحكم</h3>
+
+        <a class="active"><i class="fas fa-chart-line"></i> الرئيسية</a>
+        <a><i class="fas fa-shopping-cart"></i> الطلبات</a>
+        <a><i class="fas fa-pills"></i> الأدوية</a>
+        <a><i class="fas fa-tags"></i> العروض</a>
+        <a><i class="fas fa-users"></i> المستخدمون</a>
+        <a><i class="fas fa-gear"></i> الإعدادات</a>
+        <a class="logout"><i class="fas fa-right-from-bracket"></i> تسجيل الخروج</a>
+    </aside>
+
+   <!-- المحتوى -->
+    <div class="admin-content">
+
+        <h2>مرحباً بك 👋</h2>
+        <p class="subtitle">لوحة إدارة صيدلية الرحمة</p>
+
+        <!-- الإحصائيات -->
+        <div class="stats-grid">
+
+            <div class="stat-card">
+                <i class="fas fa-shopping-bag"></i>
+                <h4>الطلبات</h4>
+                <span>125</span>
+            </div>
+
+            <div class="stat-card">
+                <i class="fas fa-pills"></i>
+                <h4>الأدوية</h4>
+                <span>340</span>
+            </div>
+
+            <div class="stat-card">
+                <i class="fas fa-users"></i>
+                <h4>المستخدمون</h4>
+                <span>89</span>
+            </div>
+
+            <div class="stat-card">
+                <i class="fas fa-tags"></i>
+                <h4>العروض</h4>
+                <span>12</span>
+            </div>
+
+        </div>
+
+        <!-- آخر الطلبات -->
+        <div class="admin-box">
+            <h3>آخر الطلبات</h3>
+
+            <table class="admin-table">
+                <tr>
+                    <th>رقم الطلب</th>
+                    <th>العميل</th>
+                    <th>المبلغ</th>
+                    <th>الحالة</th>
+                </tr>
+
+                <tr>
+                    <td>#1025</td>
+                    <td>محمد أحمد</td>
+                    <td>45 د.ل</td>
+                    <td class="done">تم التوصيل</td>
+                </tr>
+
+                <tr>
+                    <td>#1026</td>
+                    <td>سارة علي</td>
+                    <td>32 د.ل</td>
+                    <td class="pending">قيد التجهيز</td>
+                </tr>
+
+                <tr>
+                    <td>#1026</td>
+                    <td>سارة علي</td>
+                    <td>32 د.ل</td>
+                    <td class="pending">قيد التجهيز</td>
+                </tr>
+
+                <tr>
+                    <td>#1026</td>
+                    <td>سارة علي</td>
+                    <td>32 د.ل</td>
+                    <td class="pending">قيد التجهيز</td>
+                </tr>
+
+                <tr>
+                    <td>#1026</td>
+                    <td>سارة علي</td>
+                    <td>32 د.ل</td>
+                    <td class="pending">قيد التجهيز</td>
+                </tr>
+
+                <tr>
+                    <td>#1026</td>
+                    <td>سارة علي</td>
+                    <td>32 د.ل</td>
+                    <td class="pending">قيد التجهيز</td>
+                </tr>
+
+
+                <tr>
+                    <td>#1026</td>
+                    <td>سارة علي</td>
+                    <td>32 د.ل</td>
+                    <td class="pending">قيد التجهيز</td>
+                </tr>
+
+
+                <tr>
+                    <td>#1026</td>
+                    <td>سارة علي</td>
+                    <td>32 د.ل</td>
+                    <td class="pending">قيد التجهيز</td>
+                </tr>
+            </table>
+        </div>
+
+    </div>
+</section>
+
+
+
+
+
+
+<br><br>
+ <!-- أسفل الفوتر -->
+    <div class="footer-bottom">
+        <div class="footer-col">
+            <h4>الإدارة الرئيسية</h4>
+            <p>+218928164726</p>
+            <p>+218910351822</p>
+            <p>info@almhema.ly</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>التسويق</h4>
+            <p>+218930424310</p>
+            <p>+218910320767</p>
+            <p>marketing@almhema.ly</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>التوظيف</h4>
+            <p>+218919079819</p>
+            <p>+218944702614</p>
+            <p>hr@almhema.ly</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>إدارة الصيدليات</h4>
+            <p>+218915334653</p>
+            <p>+218913109132</p>
+            <p>pharmacy@almhema.ly</p>
+        </div>
+    </div>
+<br><br>
+  <!-- أيقونات التواصل الأصلية -->
+        <div class="social-icons">
+            <a href="https://www.facebook.com/ "       target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/  " target="_blank"><i class="fab fa-whatsapp"></i></a>
+        </div>
+
+
+<footer>
+
+        <h6> جميع الحقوق محفوظة 2025 &copy;   </h6>
+  
+ </footer>
+
+<!-- ================= JS ================= -->
+<script>
+/* Mobile menu */
+function toggleMenu(){
+    document.getElementById("nav").classList.toggle("active");
+}
+
+/* Scroll animations */
+function revealOnScroll(){
+    document.querySelectorAll('.fade-up, .zoom-in').forEach(el=>{
+        let top = el.getBoundingClientRect().top;
+        if(top < window.innerHeight - 70){
+            el.classList.add('show');
+        }
+    });
+}
+window.addEventListener("scroll", revealOnScroll);
+revealOnScroll();
+
+
+</script>
+
+
+</body>
+</html>

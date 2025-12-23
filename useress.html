@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title> إدارة المستخدمين</title>
+<link rel="stylesheet"  href="useress.css">
+<link rel="icon"  href="alogophi.ico">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<!-- ================= HEADER ================= -->
+<header>
+   <div class="logo">
+        <img src="alogoph.jpg" alt="صيدلية الرحمة" class="logo-img">
+        <span>صيدلية الرحمة</span>
+   </div>
+
+    <nav id="nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="meddicine.html">الأدوية</a>
+        <a href="#">العروض</a>
+        <a href="ourservice.html">خدماتنا</a>
+        <a href="connectwithus.html">تواصل معنا</a>
+    </nav>
+
+    
+    <div class="menu-btn" onclick="toggleMenu()">☰</div>
+</header>
+
+<!-- ================= ADMIN DASHBOARD ================= -->
+<section class="admin-dashboard">
+
+    <!-- القائمة الجانبية -->
+    <aside class="admin-sidebar">
+        <h3>لوحة التحكم</h3>
+
+        <a class="active"><i class="fas fa-chart-line"></i> الرئيسية</a>
+        <a><i class="fas fa-shopping-cart"></i> الطلبات</a>
+        <a><i class="fas fa-pills"></i> الأدوية</a>
+        <a><i class="fas fa-tags"></i> العروض</a>
+        <a><i class="fas fa-users"></i> المستخدمون</a>
+        <a><i class="fas fa-gear"></i> الإعدادات</a>
+        <a class="logout"><i class="fas fa-right-from-bracket"></i> تسجيل الخروج</a>
+    </aside>
+
+    <!-- المحتوى -->
+    <div class="admin-content">
+
+        <h2>مرحباً بك 👋</h2>
+        <p class="subtitle">لوحة إدارة صيدلية الرحمة</p>
+<br><br>
+        <!-- الإحصائيات -->
+        <div class="stats-grid">
+
+            <div class="stat-card">
+                <i class="fas fa-shopping-bag"></i>
+                <h4>الطلبات</h4>
+                <span>125</span>
+            </div>
+
+            <div class="stat-card">
+                <i class="fas fa-pills"></i>
+                <h4>الأدوية</h4>
+                <span>340</span>
+            </div>
+
+            <div class="stat-card">
+                <i class="fas fa-users"></i>
+                <h4>المستخدمون</h4>
+                <span>89</span>
+            </div>
+
+            <div class="stat-card">
+                <i class="fas fa-tags"></i>
+                <h4>العروض</h4>
+                <span>12</span>
+            </div>
+
+        </div>
+<br><br>
+    
+
+    <h2 class="users-title">إدارة المستخدمين</h2><br>
+    <p class="users-subtitle">عرض والتحكم في حسابات المستخدمين</p>
+<br>
+<table class="admin-table">
+    <tr>
+        <th>#</th>
+        <th>الاسم</th>
+        <th>البريد الإلكتروني</th>
+        <th>الهاتف</th>
+        <th>الحالة</th>
+        <th>الإجراءات</th>
+    </tr>
+
+  
+    <tr>
+    <td data-label="#">1</td>
+    <td data-label="الاسم">محمد أحمد</td>
+    <td data-label="البريد الإلكتروني">mohamed@mail.com</td>
+    <td data-label="الهاتف">0912345678</td>
+    <td data-label="الحالة" class="status active">نشط</td>
+    <td data-label="الإجراءات">
+         <button class="btn edit" onclick="openEditModal(this)">تعديل</button>
+        <button class="btn block" onclick="toggleStatus(this)">حظر</button>
+              <button class="btn delete">حذف</button>
+    </td>
+</tr>
+
+
+ <tr>
+    <td data-label="#">1</td>
+    <td data-label="الاسم">سارة علي</td>
+    <td data-label="البريد الإلكتروني">sara@mail.com</td>
+    <td data-label="الهاتف">0923456789</td>
+    <td data-label="الحالة" class="status active">نشط</td>
+    <td data-label="الإجراءات">
+         <button class="btn edit" onclick="openEditModal(this)">تعديل</button>
+        <button class="btn block" onclick="toggleStatus(this)">حظر</button>
+              <button class="btn delete">حذف</button>
+    </td>
+</tr>
+
+ <tr>
+    <td data-label="#">1</td>
+    <td data-label="الاسم">محمد أحمد</td>
+    <td data-label="البريد الإلكتروني">mohamed@mail.com</td>
+    <td data-label="الهاتف">0912345678</td>
+    <td data-label="الحالة" class="status active">نشط</td>
+    <td data-label="الإجراءات">
+         <button class="btn edit" onclick="openEditModal(this)">تعديل</button>
+        <button class="btn block" onclick="toggleStatus(this)">حظر</button>
+              <button class="btn delete">حذف</button>
+    </td>
+</tr>
+
+</table>
+
+
+    </div>
+</section>
+
+<!-- ===== Edit User Modal ===== -->
+<div class="modal" id="editUserModal">
+
+    <div class="modal-content">
+
+        <span class="close-btn" onclick="closeEditModal()">&times;</span>
+
+        <h3>تعديل بيانات المستخدم</h3>
+
+        <form id="editUserForm">
+
+    <label>الاسم الكامل</label>
+    <input 
+        type="text"
+        id="editName"
+        maxlength="100"
+        placeholder="الاسم الكامل (حد أقصى 100 حرف)"
+        required
+    >
+
+    <label>البريد الإلكتروني</label>
+    <input 
+        type="email"
+        id="editEmail"
+        placeholder="example@mail.com"
+        required
+    >
+
+    <label>رقم الهاتف</label>
+    <input 
+        type="text"
+        id="editPhone"
+        placeholder="09XXXXXXXX"
+        pattern="[0-9]{10}"
+        title="رقم الهاتف يجب أن يكون 10 أرقام"
+        required
+    >
+
+    <button type="submit" class="save-btn">حفظ التعديلات</button>
+
+</form>
+
+
+    </div>
+
+</div>
+
+
+
+
+
+<br><br>
+ <!-- أسفل الفوتر -->
+    <div class="footer-bottom">
+        <div class="footer-col">
+            <h4>الإدارة الرئيسية</h4>
+            <p>+218928164726</p>
+            <p>+218910351822</p>
+            <p>info@almhema.ly</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>التسويق</h4>
+            <p>+218930424310</p>
+            <p>+218910320767</p>
+            <p>marketing@almhema.ly</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>التوظيف</h4>
+            <p>+218919079819</p>
+            <p>+218944702614</p>
+            <p>hr@almhema.ly</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>إدارة الصيدليات</h4>
+            <p>+218915334653</p>
+            <p>+218913109132</p>
+            <p>pharmacy@almhema.ly</p>
+        </div>
+    </div>
+<br><br>
+  <!-- أيقونات التواصل الأصلية -->
+        <div class="social-icons">
+            <a href="https://www.facebook.com/ "       target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/  " target="_blank"><i class="fab fa-whatsapp"></i></a>
+        </div>
+
+
+<footer>
+
+        <h6> جميع الحقوق محفوظة 2025 &copy;   </h6>
+  
+ </footer>
+
+<!-- ================= JS ================= -->
+<script>
+/* Mobile menu */
+function toggleMenu(){
+    document.getElementById("nav").classList.toggle("active");
+}
+
+/* Scroll animations */
+function revealOnScroll(){
+    document.querySelectorAll('.fade-up, .zoom-in').forEach(el=>{
+        let top = el.getBoundingClientRect().top;
+        if(top < window.innerHeight - 70){
+            el.classList.add('show');
+        }
+    });
+}
+window.addEventListener("scroll", revealOnScroll);
+revealOnScroll();
+
+
+</script>
+
+<script>
+function toggleStatus(button){
+    const row = button.closest("tr");
+    const statusCell = row.querySelector(".status");
+
+    if(!statusCell) return;
+
+    if(statusCell.classList.contains("active")){
+        statusCell.textContent = "محظور";
+        statusCell.classList.remove("active");
+        statusCell.classList.add("blocked");
+
+        button.textContent = "إلغاء الحظر";
+        button.classList.remove("block");
+        button.classList.add("unblock");
+    }else{
+        statusCell.textContent = "نشط";
+        statusCell.classList.remove("blocked");
+        statusCell.classList.add("active");
+
+        button.textContent = "حظر";
+        button.classList.remove("unblock");
+        button.classList.add("block");
+    }
+}
+</script>
+
+
+<script>
+let currentRow = null;
+
+// فتح نافذة التعديل
+function openEditModal(button){
+    currentRow = button.closest("tr");
+
+    document.getElementById("editName").value =
+        currentRow.children[1].textContent;
+
+    document.getElementById("editEmail").value =
+        currentRow.children[2].textContent;
+
+    document.getElementById("editPhone").value =
+        currentRow.children[3].textContent;
+
+    document.getElementById("editUserModal").style.display = "flex";
+}
+
+// إغلاق النافذة
+function closeEditModal(){
+    document.getElementById("editUserModal").style.display = "none";
+}
+
+// حفظ التعديلات
+document.getElementById("editUserForm").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    const name  = document.getElementById("editName").value.trim();
+    const email = document.getElementById("editEmail").value.trim();
+    const phone = document.getElementById("editPhone").value.trim();
+
+    // تحقق الاسم
+    if(name.length === 0 || name.length > 100){
+        alert("❌ الاسم يجب أن يكون بين 1 و 100 حرف");
+        return;
+    }
+
+    // تحقق رقم الهاتف
+    if(!/^[0-9]{10}$/.test(phone)){
+        alert("❌ رقم الهاتف يجب أن يتكون من 10 أرقام فقط");
+        return;
+    }
+
+    // تحقق البريد (احتياطي)
+    if(!/^\S+@\S+\.\S+$/.test(email)){
+        alert("❌ البريد الإلكتروني غير صحيح");
+        return;
+    }
+
+    /* حفظ التعديلات في الجدول */
+    currentRow.children[1].textContent = name;
+    currentRow.children[2].textContent = email;
+    currentRow.children[3].textContent = phone;
+
+    closeEditModal();
+});
+</script>
+
+
+</body>
+</html>
